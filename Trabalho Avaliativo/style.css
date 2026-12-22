@@ -1,0 +1,132 @@
+:root {
+    --bg-color: #f4f6f7;
+    --card-bg: #ffffff;
+    --primary-color: #2563eb;
+    --secondary-color: #475569;
+    --text-main: #1e293b;
+    --text-muted: #64748b;
+    --border-color: #cbd5e1;
+    --input-bg: #f1f5f9;
+}
+
+body.dark-mode {
+    --bg-color: #1e293b;
+    --card-bg: #334155;
+    --primary-color: #3b82f6;
+    --secondary-color: #94a3b8;
+    --text-main: #f1f5f9;
+    --text-muted: #cbd5e1;
+    --border-color: #475569;
+    --input-bg: #475569;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
+    gap: 20px;
+    align-items: start;
+    align-content: start;
+    max-width: 1200px;
+    min-height: 100vh;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    transition: background-color 0.3s, color 0.3s;
+}
+
+header {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid var(--border-color);
+}
+
+.header-action,
+.input-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+    background-color: var(--card-bg);
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.12);
+}
+
+.card h2 {
+    font-size: 1.2rem;
+    color: var(--primary-color);
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-height: 420px;
+    overflow-y: auto;
+    color: var(--text-muted);
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 10px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    background-color: var(--input-bg);
+    color: var(--text-main);
+}
+
+button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    background-color: var(--primary-color);
+    color: #ffffff;
+    cursor: pointer;
+}
+
+button:hover {
+    filter: brightness(1.1);
+}
+
+.btn-secondario {
+    background-color: var(--secondary-color);
+}
+
+body.dark-mode .btn-secondario {
+    color: #1e293b;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    align-self: center;
+    border-radius: 6px;
+}
+
+a {
+    color: var(--primary-color);
+}
+
+body.dark-mode .card h2,
+body.dark-mode a {
+    color: #93c5fd;
+}

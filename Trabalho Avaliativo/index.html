@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DashBoard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>DashBoard Avaliativo</h1> 
+        <div class="header-action" >
+            <button id="btn-tema" class="btn-secondario">Modo Escuro</button>
+            <button id="btn-atualizar">Atualizar Dados</button>
+        </div>
+    </header>
+
+    <section class="card">
+        <h2>Clima de Goiânia</h2>
+        <div id="clima-conteudo" class="card-body">
+            <p>Temperatura: 25°C</p>
+            <p>Condição: Ensolarado</p>
+            <p>Umidade: 60%</p>
+        </div>
+    </section>
+
+      <section class="card">
+        <h2>Busca por CEP</h2>
+        <div class="input-group">
+            <input type="text" id="cep-input" placeholder="Digite o CEP">
+            <button id="btn-buscar-cep">Buscar</button>
+        </div>
+        <div id="cep-conteudo" class="card-body">
+            <p>Informe o CEP para a busca: </p>
+        </div>
+    </section>
+
+    <section class="card">
+    <h2>Validar CPF</h2>
+    <div class="input-group">
+        <input type="text" id="cpf-input" placeholder="Digite o CPF">
+        <button id="btn-cpf">Validar</button>
+    </div>
+    <div id="cpf-conteudo" class="card-body">
+        <p>Informe o CPF para validar:</p>
+    </div>
+    </section>
+ 
+    <section class="card">
+    <h2>Letra de Música</h2>
+    <div class="input-group">
+        <input type="text" id="artista-input" placeholder="Artista">
+        <input type="text" id="musica-input" placeholder="Música">
+        <button id="btn-letra">Buscar</button>
+    </div>
+    <div id="letra-conteudo" class="card-body" style="white-space: pre-line">
+        <p>Informe o artista e a música:</p>
+    </div>
+    </section>
+    
+    <section class="card">
+    <h2>Pesquisar na Wikipédia</h2>
+    <div class="input-group">
+        <input type="text" id="wiki-input" placeholder="Ex.: Goiânia">
+        <button id="btn-wiki">Pesquisar</button>
+    </div>
+    <div id="wiki-conteudo" class="card-body">
+        <p>Informe um assunto:</p>
+    </div>
+    </section>
+    
+    <section class="card">
+    <h2>Buscar Livros</h2>
+    <div class="input-group">
+        <input type="text" id="livro-input" placeholder="Título ou autor">
+        <button id="btn-livro">Buscar</button>
+    </div>
+    <div id="livro-conteudo" class="card-body">
+        <p>Informe um livro:</p>
+    </div>
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
